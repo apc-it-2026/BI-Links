@@ -1,0 +1,116 @@
+D:\BI_API\BI_REPORTS_API\BI_REPORTS_API\bin\Debug\net8.0\appsettings.Development.json
+D:\BI_API\BI_REPORTS_API\BI_REPORTS_API\bin\Debug\net8.0\appsettings.json
+D:\BI_API\BI_REPORTS_API\BI_REPORTS_API\bin\Debug\net8.0\BI_REPORTS_API.exe
+D:\BI_API\BI_REPORTS_API\BI_REPORTS_API\bin\Debug\net8.0\BI_REPORTS_API.deps.json
+D:\BI_API\BI_REPORTS_API\BI_REPORTS_API\bin\Debug\net8.0\BI_REPORTS_API.runtimeconfig.json
+D:\BI_API\BI_REPORTS_API\BI_REPORTS_API\bin\Debug\net8.0\BI_REPORTS_API.dll
+D:\BI_API\BI_REPORTS_API\BI_REPORTS_API\bin\Debug\net8.0\BI_REPORTS_API.pdb
+D:\BI_API\BI_REPORTS_API\BI_REPORTS_API\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.dll
+D:\BI_API\BI_REPORTS_API\BI_REPORTS_API\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+D:\BI_API\BI_REPORTS_API\BI_REPORTS_API\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Relational.dll
+D:\BI_API\BI_REPORTS_API\BI_REPORTS_API\bin\Debug\net8.0\Microsoft.Extensions.Caching.Abstractions.dll
+D:\BI_API\BI_REPORTS_API\BI_REPORTS_API\bin\Debug\net8.0\Microsoft.Extensions.Caching.Memory.dll
+D:\BI_API\BI_REPORTS_API\BI_REPORTS_API\bin\Debug\net8.0\Microsoft.Extensions.Configuration.Abstractions.dll
+D:\BI_API\BI_REPORTS_API\BI_REPORTS_API\bin\Debug\net8.0\Microsoft.Extensions.DependencyInjection.dll
+D:\BI_API\BI_REPORTS_API\BI_REPORTS_API\bin\Debug\net8.0\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+D:\BI_API\BI_REPORTS_API\BI_REPORTS_API\bin\Debug\net8.0\Microsoft.Extensions.Logging.dll
+D:\BI_API\BI_REPORTS_API\BI_REPORTS_API\bin\Debug\net8.0\Microsoft.Extensions.Logging.Abstractions.dll
+D:\BI_API\BI_REPORTS_API\BI_REPORTS_API\bin\Debug\net8.0\Microsoft.Extensions.Options.dll
+D:\BI_API\BI_REPORTS_API\BI_REPORTS_API\bin\Debug\net8.0\Microsoft.Extensions.Primitives.dll
+D:\BI_API\BI_REPORTS_API\BI_REPORTS_API\bin\Debug\net8.0\Microsoft.OpenApi.dll
+D:\BI_API\BI_REPORTS_API\BI_REPORTS_API\bin\Debug\net8.0\Oracle.EntityFrameworkCore.dll
+D:\BI_API\BI_REPORTS_API\BI_REPORTS_API\bin\Debug\net8.0\Oracle.ManagedDataAccess.dll
+D:\BI_API\BI_REPORTS_API\BI_REPORTS_API\bin\Debug\net8.0\Swashbuckle.AspNetCore.Swagger.dll
+D:\BI_API\BI_REPORTS_API\BI_REPORTS_API\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+D:\BI_API\BI_REPORTS_API\BI_REPORTS_API\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+D:\BI_API\BI_REPORTS_API\BI_REPORTS_API\bin\Debug\net8.0\System.Configuration.ConfigurationManager.dll
+D:\BI_API\BI_REPORTS_API\BI_REPORTS_API\bin\Debug\net8.0\System.Diagnostics.DiagnosticSource.dll
+D:\BI_API\BI_REPORTS_API\BI_REPORTS_API\bin\Debug\net8.0\System.Diagnostics.PerformanceCounter.dll
+D:\BI_API\BI_REPORTS_API\BI_REPORTS_API\bin\Debug\net8.0\System.DirectoryServices.Protocols.dll
+D:\BI_API\BI_REPORTS_API\BI_REPORTS_API\bin\Debug\net8.0\System.Formats.Asn1.dll
+D:\BI_API\BI_REPORTS_API\BI_REPORTS_API\bin\Debug\net8.0\System.Security.Cryptography.Pkcs.dll
+D:\BI_API\BI_REPORTS_API\BI_REPORTS_API\bin\Debug\net8.0\System.Security.Cryptography.ProtectedData.dll
+D:\BI_API\BI_REPORTS_API\BI_REPORTS_API\bin\Debug\net8.0\runtimes\win\lib\net8.0\System.Diagnostics.PerformanceCounter.dll
+D:\BI_API\BI_REPORTS_API\BI_REPORTS_API\bin\Debug\net8.0\runtimes\linux\lib\net8.0\System.DirectoryServices.Protocols.dll
+D:\BI_API\BI_REPORTS_API\BI_REPORTS_API\bin\Debug\net8.0\runtimes\osx\lib\net8.0\System.DirectoryServices.Protocols.dll
+D:\BI_API\BI_REPORTS_API\BI_REPORTS_API\bin\Debug\net8.0\runtimes\win\lib\net8.0\System.DirectoryServices.Protocols.dll
+D:\BI_API\BI_REPORTS_API\BI_REPORTS_API\bin\Debug\net8.0\runtimes\win\lib\net8.0\System.Security.Cryptography.Pkcs.dll
+D:\BI_API\BI_REPORTS_API\BI_REPORTS_API\obj\Debug\net8.0\BI_REPORTS_API.csproj.AssemblyReference.cache
+D:\BI_API\BI_REPORTS_API\BI_REPORTS_API\obj\Debug\net8.0\BI_REPORTS_API.GeneratedMSBuildEditorConfig.editorconfig
+D:\BI_API\BI_REPORTS_API\BI_REPORTS_API\obj\Debug\net8.0\BI_REPORTS_API.AssemblyInfoInputs.cache
+D:\BI_API\BI_REPORTS_API\BI_REPORTS_API\obj\Debug\net8.0\BI_REPORTS_API.AssemblyInfo.cs
+D:\BI_API\BI_REPORTS_API\BI_REPORTS_API\obj\Debug\net8.0\BI_REPORTS_API.csproj.CoreCompileInputs.cache
+D:\BI_API\BI_REPORTS_API\BI_REPORTS_API\obj\Debug\net8.0\BI_REPORTS_API.MvcApplicationPartsAssemblyInfo.cs
+D:\BI_API\BI_REPORTS_API\BI_REPORTS_API\obj\Debug\net8.0\BI_REPORTS_API.MvcApplicationPartsAssemblyInfo.cache
+D:\BI_API\BI_REPORTS_API\BI_REPORTS_API\obj\Debug\net8.0\staticwebassets.build.json
+D:\BI_API\BI_REPORTS_API\BI_REPORTS_API\obj\Debug\net8.0\staticwebassets.development.json
+D:\BI_API\BI_REPORTS_API\BI_REPORTS_API\obj\Debug\net8.0\staticwebassets\msbuild.BI_REPORTS_API.Microsoft.AspNetCore.StaticWebAssets.props
+D:\BI_API\BI_REPORTS_API\BI_REPORTS_API\obj\Debug\net8.0\staticwebassets\msbuild.build.BI_REPORTS_API.props
+D:\BI_API\BI_REPORTS_API\BI_REPORTS_API\obj\Debug\net8.0\staticwebassets\msbuild.buildMultiTargeting.BI_REPORTS_API.props
+D:\BI_API\BI_REPORTS_API\BI_REPORTS_API\obj\Debug\net8.0\staticwebassets\msbuild.buildTransitive.BI_REPORTS_API.props
+D:\BI_API\BI_REPORTS_API\BI_REPORTS_API\obj\Debug\net8.0\staticwebassets.pack.json
+D:\BI_API\BI_REPORTS_API\BI_REPORTS_API\obj\Debug\net8.0\scopedcss\bundle\BI_REPORTS_API.styles.css
+D:\BI_API\BI_REPORTS_API\BI_REPORTS_API\obj\Debug\net8.0\BI_REPORTS_API.csproj.CopyComplete
+D:\BI_API\BI_REPORTS_API\BI_REPORTS_API\obj\Debug\net8.0\BI_REPORTS_API.dll
+D:\BI_API\BI_REPORTS_API\BI_REPORTS_API\obj\Debug\net8.0\refint\BI_REPORTS_API.dll
+D:\BI_API\BI_REPORTS_API\BI_REPORTS_API\obj\Debug\net8.0\BI_REPORTS_API.pdb
+D:\BI_API\BI_REPORTS_API\BI_REPORTS_API\obj\Debug\net8.0\BI_REPORTS_API.genruntimeconfig.cache
+D:\BI_API\BI_REPORTS_API\BI_REPORTS_API\obj\Debug\net8.0\ref\BI_REPORTS_API.dll
+D:\BI LINKS VISUALIZATION TASK\BI_API\BI_REPORTS_API\BI_REPORTS_API\bin\Debug\net8.0\appsettings.Development.json
+D:\BI LINKS VISUALIZATION TASK\BI_API\BI_REPORTS_API\BI_REPORTS_API\bin\Debug\net8.0\appsettings.json
+D:\BI LINKS VISUALIZATION TASK\BI_API\BI_REPORTS_API\BI_REPORTS_API\bin\Debug\net8.0\BI_REPORTS_API.exe
+D:\BI LINKS VISUALIZATION TASK\BI_API\BI_REPORTS_API\BI_REPORTS_API\bin\Debug\net8.0\BI_REPORTS_API.deps.json
+D:\BI LINKS VISUALIZATION TASK\BI_API\BI_REPORTS_API\BI_REPORTS_API\bin\Debug\net8.0\BI_REPORTS_API.runtimeconfig.json
+D:\BI LINKS VISUALIZATION TASK\BI_API\BI_REPORTS_API\BI_REPORTS_API\bin\Debug\net8.0\BI_REPORTS_API.dll
+D:\BI LINKS VISUALIZATION TASK\BI_API\BI_REPORTS_API\BI_REPORTS_API\bin\Debug\net8.0\BI_REPORTS_API.pdb
+D:\BI LINKS VISUALIZATION TASK\BI_API\BI_REPORTS_API\BI_REPORTS_API\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.dll
+D:\BI LINKS VISUALIZATION TASK\BI_API\BI_REPORTS_API\BI_REPORTS_API\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+D:\BI LINKS VISUALIZATION TASK\BI_API\BI_REPORTS_API\BI_REPORTS_API\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Relational.dll
+D:\BI LINKS VISUALIZATION TASK\BI_API\BI_REPORTS_API\BI_REPORTS_API\bin\Debug\net8.0\Microsoft.Extensions.Caching.Abstractions.dll
+D:\BI LINKS VISUALIZATION TASK\BI_API\BI_REPORTS_API\BI_REPORTS_API\bin\Debug\net8.0\Microsoft.Extensions.Caching.Memory.dll
+D:\BI LINKS VISUALIZATION TASK\BI_API\BI_REPORTS_API\BI_REPORTS_API\bin\Debug\net8.0\Microsoft.Extensions.Configuration.Abstractions.dll
+D:\BI LINKS VISUALIZATION TASK\BI_API\BI_REPORTS_API\BI_REPORTS_API\bin\Debug\net8.0\Microsoft.Extensions.DependencyInjection.dll
+D:\BI LINKS VISUALIZATION TASK\BI_API\BI_REPORTS_API\BI_REPORTS_API\bin\Debug\net8.0\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+D:\BI LINKS VISUALIZATION TASK\BI_API\BI_REPORTS_API\BI_REPORTS_API\bin\Debug\net8.0\Microsoft.Extensions.Logging.dll
+D:\BI LINKS VISUALIZATION TASK\BI_API\BI_REPORTS_API\BI_REPORTS_API\bin\Debug\net8.0\Microsoft.Extensions.Logging.Abstractions.dll
+D:\BI LINKS VISUALIZATION TASK\BI_API\BI_REPORTS_API\BI_REPORTS_API\bin\Debug\net8.0\Microsoft.Extensions.Options.dll
+D:\BI LINKS VISUALIZATION TASK\BI_API\BI_REPORTS_API\BI_REPORTS_API\bin\Debug\net8.0\Microsoft.Extensions.Primitives.dll
+D:\BI LINKS VISUALIZATION TASK\BI_API\BI_REPORTS_API\BI_REPORTS_API\bin\Debug\net8.0\Microsoft.OpenApi.dll
+D:\BI LINKS VISUALIZATION TASK\BI_API\BI_REPORTS_API\BI_REPORTS_API\bin\Debug\net8.0\Oracle.EntityFrameworkCore.dll
+D:\BI LINKS VISUALIZATION TASK\BI_API\BI_REPORTS_API\BI_REPORTS_API\bin\Debug\net8.0\Oracle.ManagedDataAccess.dll
+D:\BI LINKS VISUALIZATION TASK\BI_API\BI_REPORTS_API\BI_REPORTS_API\bin\Debug\net8.0\Swashbuckle.AspNetCore.Swagger.dll
+D:\BI LINKS VISUALIZATION TASK\BI_API\BI_REPORTS_API\BI_REPORTS_API\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+D:\BI LINKS VISUALIZATION TASK\BI_API\BI_REPORTS_API\BI_REPORTS_API\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+D:\BI LINKS VISUALIZATION TASK\BI_API\BI_REPORTS_API\BI_REPORTS_API\bin\Debug\net8.0\System.Configuration.ConfigurationManager.dll
+D:\BI LINKS VISUALIZATION TASK\BI_API\BI_REPORTS_API\BI_REPORTS_API\bin\Debug\net8.0\System.Diagnostics.DiagnosticSource.dll
+D:\BI LINKS VISUALIZATION TASK\BI_API\BI_REPORTS_API\BI_REPORTS_API\bin\Debug\net8.0\System.Diagnostics.PerformanceCounter.dll
+D:\BI LINKS VISUALIZATION TASK\BI_API\BI_REPORTS_API\BI_REPORTS_API\bin\Debug\net8.0\System.DirectoryServices.Protocols.dll
+D:\BI LINKS VISUALIZATION TASK\BI_API\BI_REPORTS_API\BI_REPORTS_API\bin\Debug\net8.0\System.Formats.Asn1.dll
+D:\BI LINKS VISUALIZATION TASK\BI_API\BI_REPORTS_API\BI_REPORTS_API\bin\Debug\net8.0\System.Security.Cryptography.Pkcs.dll
+D:\BI LINKS VISUALIZATION TASK\BI_API\BI_REPORTS_API\BI_REPORTS_API\bin\Debug\net8.0\System.Security.Cryptography.ProtectedData.dll
+D:\BI LINKS VISUALIZATION TASK\BI_API\BI_REPORTS_API\BI_REPORTS_API\bin\Debug\net8.0\runtimes\win\lib\net8.0\System.Diagnostics.PerformanceCounter.dll
+D:\BI LINKS VISUALIZATION TASK\BI_API\BI_REPORTS_API\BI_REPORTS_API\bin\Debug\net8.0\runtimes\linux\lib\net8.0\System.DirectoryServices.Protocols.dll
+D:\BI LINKS VISUALIZATION TASK\BI_API\BI_REPORTS_API\BI_REPORTS_API\bin\Debug\net8.0\runtimes\osx\lib\net8.0\System.DirectoryServices.Protocols.dll
+D:\BI LINKS VISUALIZATION TASK\BI_API\BI_REPORTS_API\BI_REPORTS_API\bin\Debug\net8.0\runtimes\win\lib\net8.0\System.DirectoryServices.Protocols.dll
+D:\BI LINKS VISUALIZATION TASK\BI_API\BI_REPORTS_API\BI_REPORTS_API\bin\Debug\net8.0\runtimes\win\lib\net8.0\System.Security.Cryptography.Pkcs.dll
+D:\BI LINKS VISUALIZATION TASK\BI_API\BI_REPORTS_API\BI_REPORTS_API\obj\Debug\net8.0\BI_REPORTS_API.csproj.AssemblyReference.cache
+D:\BI LINKS VISUALIZATION TASK\BI_API\BI_REPORTS_API\BI_REPORTS_API\obj\Debug\net8.0\BI_REPORTS_API.GeneratedMSBuildEditorConfig.editorconfig
+D:\BI LINKS VISUALIZATION TASK\BI_API\BI_REPORTS_API\BI_REPORTS_API\obj\Debug\net8.0\BI_REPORTS_API.AssemblyInfoInputs.cache
+D:\BI LINKS VISUALIZATION TASK\BI_API\BI_REPORTS_API\BI_REPORTS_API\obj\Debug\net8.0\BI_REPORTS_API.AssemblyInfo.cs
+D:\BI LINKS VISUALIZATION TASK\BI_API\BI_REPORTS_API\BI_REPORTS_API\obj\Debug\net8.0\BI_REPORTS_API.csproj.CoreCompileInputs.cache
+D:\BI LINKS VISUALIZATION TASK\BI_API\BI_REPORTS_API\BI_REPORTS_API\obj\Debug\net8.0\BI_REPORTS_API.MvcApplicationPartsAssemblyInfo.cs
+D:\BI LINKS VISUALIZATION TASK\BI_API\BI_REPORTS_API\BI_REPORTS_API\obj\Debug\net8.0\BI_REPORTS_API.MvcApplicationPartsAssemblyInfo.cache
+D:\BI LINKS VISUALIZATION TASK\BI_API\BI_REPORTS_API\BI_REPORTS_API\obj\Debug\net8.0\staticwebassets.build.json
+D:\BI LINKS VISUALIZATION TASK\BI_API\BI_REPORTS_API\BI_REPORTS_API\obj\Debug\net8.0\staticwebassets.development.json
+D:\BI LINKS VISUALIZATION TASK\BI_API\BI_REPORTS_API\BI_REPORTS_API\obj\Debug\net8.0\staticwebassets\msbuild.BI_REPORTS_API.Microsoft.AspNetCore.StaticWebAssets.props
+D:\BI LINKS VISUALIZATION TASK\BI_API\BI_REPORTS_API\BI_REPORTS_API\obj\Debug\net8.0\staticwebassets\msbuild.build.BI_REPORTS_API.props
+D:\BI LINKS VISUALIZATION TASK\BI_API\BI_REPORTS_API\BI_REPORTS_API\obj\Debug\net8.0\staticwebassets\msbuild.buildMultiTargeting.BI_REPORTS_API.props
+D:\BI LINKS VISUALIZATION TASK\BI_API\BI_REPORTS_API\BI_REPORTS_API\obj\Debug\net8.0\staticwebassets\msbuild.buildTransitive.BI_REPORTS_API.props
+D:\BI LINKS VISUALIZATION TASK\BI_API\BI_REPORTS_API\BI_REPORTS_API\obj\Debug\net8.0\staticwebassets.pack.json
+D:\BI LINKS VISUALIZATION TASK\BI_API\BI_REPORTS_API\BI_REPORTS_API\obj\Debug\net8.0\scopedcss\bundle\BI_REPORTS_API.styles.css
+D:\BI LINKS VISUALIZATION TASK\BI_API\BI_REPORTS_API\BI_REPORTS_API\obj\Debug\net8.0\BI_REPORTS_API.csproj.CopyComplete
+D:\BI LINKS VISUALIZATION TASK\BI_API\BI_REPORTS_API\BI_REPORTS_API\obj\Debug\net8.0\BI_REPORTS_API.dll
+D:\BI LINKS VISUALIZATION TASK\BI_API\BI_REPORTS_API\BI_REPORTS_API\obj\Debug\net8.0\refint\BI_REPORTS_API.dll
+D:\BI LINKS VISUALIZATION TASK\BI_API\BI_REPORTS_API\BI_REPORTS_API\obj\Debug\net8.0\BI_REPORTS_API.pdb
+D:\BI LINKS VISUALIZATION TASK\BI_API\BI_REPORTS_API\BI_REPORTS_API\obj\Debug\net8.0\BI_REPORTS_API.genruntimeconfig.cache
+D:\BI LINKS VISUALIZATION TASK\BI_API\BI_REPORTS_API\BI_REPORTS_API\obj\Debug\net8.0\ref\BI_REPORTS_API.dll

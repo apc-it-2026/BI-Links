@@ -1,0 +1,11 @@
+{
+  "Version": 1,
+  "Hash": "B4AwTWbkJz3pj369olcx1O6fFpcYZOvID7iN+hsDXfo=",
+  "Source": "BI_REPORTS_API",
+  "BasePath": "_content/BI_REPORTS_API",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": []
+}
